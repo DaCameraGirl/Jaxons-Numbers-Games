@@ -31,3 +31,18 @@ Open `index.html` in a browser.
 This repo is a static site and can deploy directly to GitHub Pages.
 
 Live page: `https://dacameragirl.github.io/Jaxons-Numbers-Games/`
+
+# Jaxons-Numbers-Games
+
+A public project by DaCameraGirl.
+
+## Live demo
+
+https://dacameragirl.github.io/Jaxons-Numbers-Games/
+
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
